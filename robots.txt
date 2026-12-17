@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://gwaoe-moa.co.kr/sitemap.xml
 Sitemap: https://gwaoe-moa.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:6f52c72656f19e984287bb9e8c65526a07de81b612b52930d84d9053644dc326:NL+/hHI9BCi+CkEzk7qTug==
